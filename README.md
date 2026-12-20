@@ -20,7 +20,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-dark.svg">
-  <img alt="Contribs. 108 merged PRs. 45 stars earned. 2,549 contributions in 229 days. 15 repos contributed to." src="assets/contrib-light.svg" width="660">
+  <img alt="Contribs. 109 merged PRs. 45 stars earned. 2,551 contributions in 229 days. 15 repos contributed to." src="assets/contrib-light.svg" width="660">
 </picture>
 </p>
 <p align="center">
